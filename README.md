@@ -29,3 +29,7 @@ See explainations in config/config.tmp.js
 5. Modify the `config/config.js` file as your like.
 6. Run `make update_all` to update microapps.
 
+## License
+
+This project is licensed under the MITNC-1.0 (MIT + NO CLAUDE) license. See [LICENSE](LICENSE).
+
